@@ -1,7 +1,7 @@
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 from urllib.parse import quote_plus
-import time
 
 from dotenv import load_dotenv
 from tinyfish import TinyFish, RunStatus
@@ -68,6 +68,8 @@ def build_goal(q: UserQuery) -> str:
     if q.pincode:
         goal += f" If there is a delivery pincode box, enter {q.pincode} and note the delivery estimate."
     return goal
+
+
 def fetch_one(client: TinyFish, retailer: str, q: UserQuery, max_wait: int = 150) -> RetailerListing:
     url = RETAILERS[retailer].format(q=quote_plus(q.query))
     try:
@@ -150,6 +152,12 @@ def fetch_all(q: UserQuery, only: list[str] | None = None) -> list[tuple[Retaile
                 listing = fut.result()
             except Exception as e:
                 listing = RetailerListing(name, "failed", reason=f"Crashed: {e}")
-                        print(f"  finished {name}: {listing.status} | {listing.reason}", flush=True)
+            print(f"  finished {name}: {listing.status} | {listing.reason}", flush=True)
             results.append((listing, datetime.now().isoformat(timespec="seconds")))
     return results
+
+
+if __name__ == "__main__":
+    q = UserQuery("Samsung Galaxy S25 256GB Navy", pincode="632014")
+    for listing, when in fetch_all(q, only=["Amazon"]):
+        print(when, listing)
