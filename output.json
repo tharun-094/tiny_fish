@@ -1,0 +1,217 @@
+{
+  "query": "Samsung Galaxy S25 256GB blue",
+  "pincode": null,
+  "results": [
+    {
+      "retailer": "Flipkart",
+      "status": "ok",
+      "mrp": 114999.0,
+      "listed_price": 91499.0,
+      "applied_discount": 0.0,
+      "effective_price": 91499.0,
+      "over_budget": false,
+      "basis": "Listed ₹91,499.00 with ₹0.00 instant discount applied (no cards declared or no matching eligible instant card offer). Cashback/EMI/exchange not subtracted.",
+      "notes": "The Samsung Galaxy S25 in Icyblue (a blue shade) with 256 GB storage is the best exact match on Flipkart; Icyblue is Samsung's official name for the blue variant of the S25.",
+      "product_url": "https://www.flipkart.com/samsung-galaxy-s25-5g-snapdragon-icyblue-256-gb/p/itmb4ce5781b8a3b",
+      "retrieved_at": "2026-12-14T15:21:02",
+      "other_offers": [
+        {
+          "provider_or_bank": "Flipkart Axis",
+          "instrument": "credit_card",
+          "benefit_type": "instant_discount",
+          "amount_type": "flat_inr",
+          "amount_value": 4000,
+          "max_cap_inr": 4000,
+          "min_order_value_inr": 91499,
+          "conditions_summary": "Cashback; Best value for you",
+          "terms_url": null
+        },
+        {
+          "provider_or_bank": "Flipkart SBI",
+          "instrument": "credit_card",
+          "benefit_type": "instant_discount",
+          "amount_type": "flat_inr",
+          "amount_value": 4000,
+          "max_cap_inr": 4000,
+          "min_order_value_inr": 91499,
+          "conditions_summary": "Cashback",
+          "terms_url": null
+        },
+        {
+          "provider_or_bank": "HDFC Bank",
+          "instrument": "credit_card",
+          "benefit_type": "no_cost_emi",
+          "amount_type": "percentage",
+          "amount_value": 0,
+          "max_cap_inr": 0,
+          "min_order_value_inr": 91499,
+          "conditions_summary": "₹7,625/m for 12 months; Best value for you",
+          "terms_url": null
+        },
+        {
+          "provider_or_bank": "SBI",
+          "instrument": "credit_card",
+          "benefit_type": "no_cost_emi",
+          "amount_type": "percentage",
+          "amount_value": 0,
+          "max_cap_inr": 0,
+          "min_order_value_inr": 91499,
+          "conditions_summary": "₹7,625/m for 12 months",
+          "terms_url": null
+        },
+        {
+          "provider_or_bank": "ICICI Bank",
+          "instrument": "credit_card",
+          "benefit_type": "no_cost_emi",
+          "amount_type": "percentage",
+          "amount_value": 0,
+          "max_cap_inr": 0,
+          "min_order_value_inr": 91499,
+          "conditions_summary": "₹7,625/m for 12 months",
+          "terms_url": null
+        },
+        {
+          "provider_or_bank": "Axis Bank",
+          "instrument": "credit_card",
+          "benefit_type": "no_cost_emi",
+          "amount_type": "percentage",
+          "amount_value": 0,
+          "max_cap_inr": 0,
+          "min_order_value_inr": 91499,
+          "conditions_summary": "₹7,625/m for 12 months",
+          "terms_url": null
+        },
+        {
+          "provider_or_bank": "Flipkart Axis Bank",
+          "instrument": "credit_card",
+          "benefit_type": "no_cost_emi",
+          "amount_type": "percentage",
+          "amount_value": 0,
+          "max_cap_inr": 0,
+          "min_order_value_inr": 91499,
+          "conditions_summary": "₹31,368/m for 3 months",
+          "terms_url": null
+        },
+        {
+          "provider_or_bank": "Flipkart SBI",
+          "instrument": "credit_card",
+          "benefit_type": "no_cost_emi",
+          "amount_type": "percentage",
+          "amount_value": 0,
+          "max_cap_inr": 0,
+          "min_order_value_inr": 91499,
+          "conditions_summary": "₹31,381/m for 3 months",
+          "terms_url": null
+        },
+        {
+          "provider_or_bank": "Bajaj Finance",
+          "instrument": "credit_card",
+          "benefit_type": "no_cost_emi",
+          "amount_type": "percentage",
+          "amount_value": 0,
+          "max_cap_inr": 0,
+          "min_order_value_inr": 91499,
+          "conditions_summary": "₹7,625/m for 12 months",
+          "terms_url": null
+        },
+        {
+          "provider_or_bank": "Kotak Mahindra Bank",
+          "instrument": "credit_card",
+          "benefit_type": "no_cost_emi",
+          "amount_type": "percentage",
+          "amount_value": 0,
+          "max_cap_inr": 0,
+          "min_order_value_inr": 91499,
+          "conditions_summary": "₹7,625/m for 12 months",
+          "terms_url": null
+        },
+        {
+          "provider_or_bank": "American Express",
+          "instrument": "credit_card",
+          "benefit_type": "no_cost_emi",
+          "amount_type": "percentage",
+          "amount_value": 0,
+          "max_cap_inr": 0,
+          "min_order_value_inr": 91499,
+          "conditions_summary": "₹7,625/m for 12 months",
+          "terms_url": null
+        },
+        {
+          "provider_or_bank": "HSBC",
+          "instrument": "credit_card",
+          "benefit_type": "no_cost_emi",
+          "amount_type": "percentage",
+          "amount_value": 0,
+          "max_cap_inr": 0,
+          "min_order_value_inr": 91499,
+          "conditions_summary": "₹7,625/m for 12 months",
+          "terms_url": null
+        },
+        {
+          "provider_or_bank": "IndusInd Bank",
+          "instrument": "credit_card",
+          "benefit_type": "no_cost_emi",
+          "amount_type": "percentage",
+          "amount_value": 0,
+          "max_cap_inr": 0,
+          "min_order_value_inr": 91499,
+          "conditions_summary": "₹7,625/m for 12 months",
+          "terms_url": null
+        },
+        {
+          "provider_or_bank": "YES BANK",
+          "instrument": "credit_card",
+          "benefit_type": "no_cost_emi",
+          "amount_type": "percentage",
+          "amount_value": 0,
+          "max_cap_inr": 0,
+          "min_order_value_inr": 91499,
+          "conditions_summary": "₹7,625/m for 12 months",
+          "terms_url": null
+        }
+      ]
+    },
+    {
+      "retailer": "Reliance Digital",
+      "status": "failed",
+      "mrp": null,
+      "listed_price": null,
+      "applied_discount": 0.0,
+      "effective_price": null,
+      "over_budget": false,
+      "basis": "Not found: No Samsung Galaxy S25 256GB variant with exactly 'Blue' as the colour exists on Reliance Digital. The available 256GB colour options are Navy, Icyblue, Blueblack, and Silver Shadow. The closest match ",
+      "notes": "Not found: No Samsung Galaxy S25 256GB variant with exactly 'Blue' as the colour exists on Reliance Digital. The available 256GB colour options are Navy, Icyblue, Blueblack, and Silver Shadow. The closest match ",
+      "product_url": null,
+      "retrieved_at": "2026-12-14T15:21:31",
+      "other_offers": []
+    },
+    {
+      "retailer": "Croma",
+      "status": "failed",
+      "mrp": null,
+      "listed_price": null,
+      "applied_discount": 0.0,
+      "effective_price": null,
+      "over_budget": false,
+      "basis": "Timed out after 150 seconds",
+      "notes": "Timed out after 150 seconds",
+      "product_url": null,
+      "retrieved_at": "2026-12-14T15:21:53",
+      "other_offers": []
+    },
+    {
+      "retailer": "Amazon",
+      "status": "failed",
+      "mrp": null,
+      "listed_price": null,
+      "applied_discount": 0.0,
+      "effective_price": null,
+      "over_budget": false,
+      "basis": "Timed out after 150 seconds",
+      "notes": "Timed out after 150 seconds",
+      "product_url": null,
+      "retrieved_at": "2026-12-14T15:21:54",
+      "other_offers": []
+    }
+  ]
+}
